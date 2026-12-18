@@ -1,3 +1,10 @@
+---
+layout: post
+title:  "Useful git commands, systemctl commands, and a python snippet"
+date:   2025-10-02 00:00:00 -0600
+categories: dev
+---
+
 # Useful git commands, systemctl commands, and a python snippet
 
 Just sharing some things I found useful recently.
