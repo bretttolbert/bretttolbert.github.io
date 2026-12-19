@@ -11,7 +11,7 @@ I've added a new [bolt-handle dexterity trainer](https://github.com/bretttolbert
 
 ![Bolt handle dexterity trainer layout](https://raw.githubusercontent.com/bretttolbert/scad-misc-projects/main/projects/bolt-handle-dexterity-trainer/screenshots/BoltHandleDexterityTrainer.png)
 
-The layout contains nine combinations of handle length and width. Each piece is labeled with its calculated length and width, making it possible to move between progressively larger grips.
+The layout contains nine combinations of handle length and width. Each piece is labeled with its calculated length and width, making it possible to progress through progressively more difficult grips. Longer handles increase resistance from thread friction, while narrower widths reduce leverage and make turning more difficult.
 
 ## Design
 
